@@ -198,3 +198,27 @@ confeti y Brisa anunciando el resultado por voz.
   celebración y anuncio con la voz grabada de Brisa.
 - Estado: **instalada** como skill propia `hero_video_roulette`
   (solo instrucciones, sin copiar código ni ejecutar scripts).
+
+## Séptima ronda (11 de diciembre de 2026): instalable como app (número 6)
+
+Último paso de la lista de Brisa Viajes: icono en la pantalla de
+inicio, pantalla completa y que funcione sin conexión. La verdad
+importante: dentro del navegador interno de WhatsApp no se puede
+instalar nada (no existe el botón de instalar); la instalación de
+verdad se hace abriendo el enlace en Chrome. La web debe decirlo
+claramente en vez de dejar un botón muerto.
+
+### 20. pwa_install_offline — instalar como app y funcionar sin conexión, sin engañar desde WhatsApp
+- Fuentes: [GoogleChrome/workbox](https://github.com/GoogleChrome/workbox)
+  (13.076 estrellas, MIT), [mdn/serviceworker-cookbook](https://github.com/mdn/serviceworker-cookbook)
+  (2.890 estrellas) y [elegantapp/pwa-asset-generator](https://github.com/elegantapp/pwa-asset-generator)
+  (3.042 estrellas, MIT) como referencia de iconos.
+- Para qué: manifiesto e iconos correctos, botón de instalar real
+  cuando Chrome lo permite, instrucciones claras (abrir en Chrome
+  → instalar) cuando se entra desde WhatsApp, y caché sin conexión
+  sensata: se guarda la web y las voces, pero no se descarga el
+  vídeo ni modelos pesados solo para guardarlos.
+- Estado: **instalada** como skill propia `pwa_install_offline`
+  (solo instrucciones, sin copiar código ni ejecutar scripts).
+- Solo catalogada: MohhPablo/native-feel-pwa (0 estrellas, MIT),
+  una skill de PWA con scripts ejecutables; no se instala tal cual.
