@@ -144,3 +144,35 @@ para ambas cosas.
 - Solo catalogada: [Moh4696/open-3d-skills](https://github.com/Moh4696/open-3d-skills)
   (720 estrellas, MIT, 9 skills de webs 3D/three.js) porque trae
   scripts ejecutables; se usa como referencia, no se instala tal cual.
+
+## Quinta ronda (11 de diciembre de 2026): «Ponme en el destino»
+
+Siguiente paso de Brisa Viajes (número 3): el visitante sube su
+foto y aparece dentro del destino, en formato historia para
+compartir. Condiciones: la foto no sale del móvil, cara y cuerpo
+sin tocar, y tiene que funcionar en Android dentro de WhatsApp.
+
+### 18. photo_destination_composite — tu foto dentro del destino, sin subirla a ningún servidor
+- Fuentes: [google-ai-edge/mediapipe](https://github.com/google-ai-edge/mediapipe)
+  (Apache-2.0; modelo selfie_segmenter de ~244 KB),
+  [huggingface/transformers.js](https://github.com/huggingface/transformers.js)
+  + Xenova/modnet (Apache-2.0; MODNet cuantizado ~6,6 MB) y
+  [addyosmani/bg-remove](https://github.com/addyosmani/bg-remove)
+  (1.042 estrellas, MIT) como app de referencia.
+- Para qué: recorte de la persona en el propio navegador,
+  composición en canvas 1080x1920 y salidas para guardar/compartir
+  que funcionan también en el navegador interno de WhatsApp
+  (donde no existe la Web Share API: imagen grande para mantener
+  pulsada y guardar).
+- Por qué esta: MediaPipe es lo más ligero y fiable para móvil;
+  MODNet da mejor pelo pero pesa más; el recorte queda con borde
+  suavizado y sombra para que parezca postal de verdad. Si el
+  recorte falla, marco postal con la foto intacta.
+- Estado: **instalada** como skill propia
+  `photo_destination_composite` (solo instrucciones).
+- Solo catalogada: [imgly/background-removal-js](https://github.com/imgly/background-removal-js)
+  (7.399 estrellas) — la mejor calidad, pero descarga 44-176 MB
+  de modelo y es AGPL-3.0; no encaja en una web que se comparte
+  por WhatsApp. Las skills de recorte con API de pago
+  (ezremove y similares) tampoco: necesitan cuenta y clave, y la
+  foto saldría del móvil.
