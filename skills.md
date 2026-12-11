@@ -122,3 +122,25 @@ navegador solo como extra cuando exista.
 - Por qué esta: es la librería de referencia para los fallos de `speechSynthesis` entre navegadores y su FAQ lo explica claro. Se adaptaron solo las ideas, sin copiar código ni ejecutar scripts.
 - Estado: **instalada** como skill propia `web_voice_reliability`.
 - No instaladas: las skills de voz de pago (Lazybird, ElevenLabs y similares) porque necesitan cuenta y clave de un servicio externo; quedan como opción si algún día quieres una voz de estudio.
+## Cuarta ronda (11 de diciembre de 2026): cara que habla y globo 3D
+
+Siguiente paso de Brisa Viajes: (1) Brisa con cara animada que se
+mueve al ritmo de su voz grabada y (2) globo terráqueo 3D con rutas
+animadas desde España. Se buscaron las referencias serias de GitHub
+para ambas cosas.
+
+### 17. talking_avatar_globe — avatar que habla + globo 3D
+- Fuentes: [vasturiano/globe.gl](https://github.com/vasturiano/globe.gl)
+  (3.264 estrellas, MIT), [met4citizen/TalkingHead](https://github.com/met4citizen/TalkingHead)
+  (1.743 estrellas, MIT) y [met4citizen/HeadAudio](https://github.com/met4citizen/HeadAudio)
+  (MIT, visemas desde el audio, sin depender del idioma).
+- Para qué: cara animada sincronizada con los MP3 de Brisa (nivel
+  fiable: avatar 2D reactivo al volumen real de la voz; nivel pro:
+  visemas con HeadAudio o avatar 3D) y globo 3D con arcos animados,
+  vuelo de cámara al tocar un destino y reglas de rendimiento WebGL
+  en móvil.
+- Estado: **instalada** como skill propia `talking_avatar_globe`
+  (solo instrucciones, sin copiar código ni ejecutar scripts).
+- Solo catalogada: [Moh4696/open-3d-skills](https://github.com/Moh4696/open-3d-skills)
+  (720 estrellas, MIT, 9 skills de webs 3D/three.js) porque trae
+  scripts ejecutables; se usa como referencia, no se instala tal cual.
