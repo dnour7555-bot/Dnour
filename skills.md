@@ -246,3 +246,30 @@ de tres puntos, nunca esconder lo principal.
   (solo instrucciones, sin copiar código ni ejecutar scripts; la
   sugerencia de instalar otra skill con npx no se adopta).
 
+## Novena ronda (11 de diciembre de 2026): Brisa busca fuera y pasa a la agencia
+
+El bot de Brisa Viajes solo contestaba con lo que hay en la app.
+Ahora, si no sabe algo, puede buscar fuera en vivo o pasar la
+conversación a la agencia por WhatsApp con un resumen ya escrito.
+
+### 22. chatbot_fallback_handoff — buscar fuera y pasar a un humano
+- Fuentes: [open-meteo/open-meteo](https://github.com/open-meteo/open-meteo)
+  (6.803 estrellas; API del tiempo gratis sin clave, con CORS,
+  uso no comercial y atribución CC BY 4.0), API REST de Wikipedia
+  en español (sin clave, CORS abierto, contenido CC BY-SA con
+  enlace de vuelta), Frankfurter (cambio de moneda sin clave,
+  tasas diarias de referencia, MIT) y enlaces oficiales de
+  WhatsApp wa.me con mensaje preescrito (nada se envía hasta que
+  la persona pulsa enviar).
+- Para qué: que Brisa responda en vivo qué tiempo hace en cada
+  destino, qué hora es allí, cuánto vale el euro en moneda local
+  y busque en Wikipedia lo que no sepa; y si aun así no puede
+  (reservas, pagos, dudas personales), ofrezca pasar a la agencia
+  por WhatsApp con el resumen de la conversación ya redactado.
+  Las búsquedas externas solo salen cuando la persona lo pide,
+  y nunca se manda la conversación entera a ningún sitio.
+- Estado: **instalada** como skill propia
+  `chatbot_fallback_handoff` (solo instrucciones, sin copiar
+  código ni ejecutar scripts).
+- Solo catalogadas: demos de handoff de 0 estrellas
+  (n8n human-fallback, bots RAG); ninguna instalada.
