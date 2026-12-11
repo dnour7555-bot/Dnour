@@ -105,3 +105,20 @@ de ejemplo NO se guardó en este repo, como pediste.
 - No instalar nada que pida contraseñas, tokens o permisos amplios.
 - Adaptar el texto, citar la fuente y respetar su licencia.
 - No duplicar lo que Muse ya sabe hacer (compras, vuelos, correo, etc.).
+
+## Tercera ronda (11 de diciembre de 2026): que Brisa hable de verdad
+
+La voz del chatbot de Brisa Viajes no se escuchaba en el móvil. Al
+revisarlo se encontró la causa probable: el navegador interno de las
+apps (WebView de Android, como el que puede abrir los enlaces desde
+WhatsApp) no ofrece la síntesis de voz del navegador, aunque Chrome
+en el mismo móvil sí. Ninguna skill arregla eso por sí sola: la
+solución fiable es audio pregrabado en archivos MP3, con la voz del
+navegador solo como extra cuando exista.
+
+### 16. web_voice_reliability — que la web hable también desde WhatsApp
+- Fuente: [leaonline/easy-speech](https://github.com/leaonline/easy-speech) (266 estrellas, licencia MIT) y el problema de Chromium sobre Web Speech en Android WebView.
+- Para qué: que un chatbot web hable en móviles Android y navegadores internos de apps, sin quedarse mudo sin explicación.
+- Por qué esta: es la librería de referencia para los fallos de `speechSynthesis` entre navegadores y su FAQ lo explica claro. Se adaptaron solo las ideas, sin copiar código ni ejecutar scripts.
+- Estado: **instalada** como skill propia `web_voice_reliability`.
+- No instaladas: las skills de voz de pago (Lazybird, ElevenLabs y similares) porque necesitan cuenta y clave de un servicio externo; quedan como opción si algún día quieres una voz de estudio.
