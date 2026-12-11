@@ -54,6 +54,50 @@ Las estrellas son las que mostraba GitHub ese día y pueden cambiar.
 - Para qué: lista curada de más de 1.000 skills de equipos oficiales y comunidad.
 - Estado: **catalogada** como índice de búsqueda. No es una skill en sí y nada de ahí se instala sin revisarlo antes.
 
+## Segunda ronda (11 de diciembre de 2026): creatividad y detalle
+
+Pediste seguir buscando skills para que el trabajo salga "brutal": más
+creatividad, más detalles, chatbots y textos que no suenen a IA. La web
+de ejemplo NO se guardó en este repo, como pediste.
+
+### 9. natural_writing — textos que suenan a persona, no a IA
+- Fuente: [blader/humanizer](https://github.com/blader/humanizer) (79.493 estrellas, licencia MIT)
+- Para qué: quitar de un texto las frases típicas de IA ("no es X, es Y", listas de tres forzadas, palabras infladas) sin cambiar lo que dice.
+- Por qué esta: es solo texto de instrucciones, muy popular y encaja con tus vídeos, pies de foto y mensajes.
+- Estado: **instalada** como skill propia `natural_writing`, en versión resumida.
+
+### 10. motion_design — animaciones y microdetalles que se notan
+- Fuente: [LottieFiles/motion-design-skill](https://github.com/LottieFiles/motion-design-skill) (4.437 estrellas, licencia MIT), con la pregunta inicial de [emilkowalski/skills](https://github.com/emilkowalski/skills) (64.691 estrellas, licencia MIT)
+- Para qué: que botones, tarjetas, transiciones y chatbots se muevan con intención (tiempos, suavidad, detalles) en vez de animar por animar.
+- Por qué esta: principios de animación universales, solo instrucciones. Se quitó la parte que sugería instalar herramientas externas.
+- Estado: **instalada** como skill propia `motion_design`.
+
+### 11. conversion_copy — textos de web y redes que venden sin inventar
+- Fuente: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/main/skills/copywriting) (65.765 estrellas, licencia MIT)
+- Para qué: titulares, páginas y publicaciones claras, con una sola acción principal y sin inventar cifras ni opiniones falsas.
+- Por qué esta: es la colección de marketing más usada y sus skills de copy y redes son solo instrucciones.
+- Estado: **instalada** como skill propia `conversion_copy`, adaptada de copywriting + social.
+
+### 12. emilkowalski/skills — animación de nivel diseñador
+- Fuente: [emilkowalski/skills](https://github.com/emilkowalski/skills) (64.691 estrellas, licencia MIT)
+- Para qué: revisar y mejorar animaciones existentes con criterio muy exigente.
+- Estado: **catalogada**. Se solapa con motion_design; se tomará alguna idea revisada cuando haga falta pulir algo concreto.
+
+### 13. anti-slop — filtro contra lo genérico
+- Fuente: [miqdadbadjuber/anti-slop](https://github.com/miqdadbadjuber/anti-slop) (11.249 estrellas)
+- Para qué: detectar diseños, textos y código que parecen generados en serie.
+- Estado: **catalogada, no instalada tal cual**: trae su propio programa (cli/scripts) y se solapa con frontend_design_taste y natural_writing.
+
+### 14. visual-skills — dirección de cine para vídeo con IA
+- Fuente: [smixs/visual-skills](https://github.com/smixs/visual-skills) (885 estrellas, licencia CC BY 4.0)
+- Para qué: prompts de vídeo e imagen con lenguaje de cine (encuadre, montaje, ritmo) para herramientas como Veo o Kling.
+- Estado: **catalogada**. Muy interesante para tus vídeos; se adaptará cuando hagamos uno con guion más cinematográfico.
+
+### 15. cometchat-skills — chatbots dentro de una web o app
+- Fuente: [cometchat/cometchat-skills](https://github.com/cometchat/cometchat-skills) (184 estrellas)
+- Para qué: añadir chat y llamadas a una web/app usando el servicio CometChat.
+- Estado: **catalogada, no instalada**: depende de un servicio externo con cuenta y claves. No se encontró una skill de diseño conversacional de calidad comparable a las demás; si un día quieres un chatbot en una web, se estudia entonces con calma.
+
 ## Reglas que sigue Lolo con skills de fuera
 
 - Leer siempre el contenido antes de confiar en una skill.
