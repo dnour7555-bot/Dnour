@@ -176,3 +176,25 @@ sin tocar, y tiene que funcionar en Android dentro de WhatsApp.
   por WhatsApp. Las skills de recorte con API de pago
   (ezremove y similares) tampoco: necesitan cuenta y clave, y la
   foto saldría del móvil.
+
+
+## Sexta ronda (11 de diciembre de 2026): vídeo de portada y ruleta «Sorpréndeme»
+
+Siguientes pasos de Brisa Viajes (números 4 y 5): portada con
+vídeo cinematográfico generado por IA y ruleta de destinos con
+confeti y Brisa anunciando el resultado por voz.
+
+### 19. hero_video_roulette — vídeo hero ligero + ruleta con confeti y vibración
+- Fuentes: [catdad/canvas-confetti](https://github.com/catdad/canvas-confetti)
+  (12.885 estrellas, ISC) y [CrazyTim/spin-wheel](https://github.com/CrazyTim/spin-wheel)
+  (351 estrellas, MIT). Para el vídeo de portada no existe una
+  skill de agente seria en GitHub; se aplican las reglas de la
+  plataforma (poster primero, muted+playsinline, no descargar
+  con ahorro de datos o movimiento reducido, pausar fuera de
+  pantalla).
+- Para qué: que la portada parezca cine sin gastar datos ni
+  batería, y que la ruleta caiga exactamente en el destino
+  elegido con easing largo, ticks con vibración, confeti de
+  celebración y anuncio con la voz grabada de Brisa.
+- Estado: **instalada** como skill propia `hero_video_roulette`
+  (solo instrucciones, sin copiar código ni ejecutar scripts).
