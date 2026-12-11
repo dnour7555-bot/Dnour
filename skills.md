@@ -222,3 +222,27 @@ claramente en vez de dejar un botón muerto.
   (solo instrucciones, sin copiar código ni ejecutar scripts).
 - Solo catalogada: MohhPablo/native-feel-pwa (0 estrellas, MIT),
   una skill de PWA con scripts ejecutables; no se instala tal cual.
+
+## Octava ronda (11 de diciembre de 2026): ordenar la app en bloques
+
+El usuario pidió reorganizar Brisa Viajes como una app de verdad:
+bloques claros y menú de tres puntos arriba a la derecha, como
+cualquier app. La regla de oro (Material Design 3): barra inferior
+con 3-5 destinos principales siempre visibles en la zona del
+pulgar, y lo secundario (ajustes, instalar, compartir) en el menú
+de tres puntos, nunca esconder lo principal.
+
+### 21. mobile_app_navigation — bloques, barra inferior y menú de tres puntos
+- Fuentes: [ceorkm/mobile-app-ui-design](https://github.com/ceorkm/mobile-app-ui-design)
+  (695 estrellas, MIT) y las guías de barra de navegación de
+  Material Design 3. Revisadas también
+  awesome-skills/mobile-app-design (116 estrellas, trae scripts)
+  y parhamb/design-skills (27 estrellas, MIT), sin instalar.
+- Para qué: pantalla principal por bloques ordenados por interés,
+  barra inferior fija con los destinos principales, menú ⋮ arriba
+  a la derecha con lo secundario agrupado, y enseñar poco a poco
+  (progressive disclosure) en vez de un scroll infinito sin orden.
+- Estado: **instalada** como skill propia `mobile_app_navigation`
+  (solo instrucciones, sin copiar código ni ejecutar scripts; la
+  sugerencia de instalar otra skill con npx no se adopta).
+
