@@ -273,3 +273,56 @@ conversación a la agencia por WhatsApp con un resumen ya escrito.
   código ni ejecutar scripts).
 - Solo catalogadas: demos de handoff de 0 estrellas
   (n8n human-fallback, bots RAG); ninguna instalada.
+
+## Décima ronda (14 de diciembre de 2026): scroll de cine, accesibilidad y que te encuentren
+
+Revisión semanal. Se buscaron huecos que las 22 entradas anteriores
+no cubrían: animación al hacer scroll de nivel profesional,
+accesibilidad de verdad (teclado, contraste, lector de pantalla) y
+SEO + cómo se ve el enlace al compartirlo. Las tres son solo
+instrucciones, licencia MIT, leídas enteras antes de instalar.
+
+### 23. gsap_scroll_storytelling — la página se mueve al hacer scroll, como cine
+- Fuente: [greensock/gsap-skills](https://github.com/greensock/gsap-skills)
+  (19.933 estrellas, MIT), las skills oficiales de GSAP
+  (gsap-core, gsap-scrolltrigger y gsap-performance).
+- Para qué: secciones que se quedan fijas mientras cambia el
+  contenido, parallax suave, paneles horizontales y tarjetas que
+  aparecen en cascada, sin tirones en el móvil y respetando a quien
+  prefiere menos movimiento.
+- Por qué esta: es la fuente oficial de la librería de animación
+  más usada en webs premiadas; complementa a motion_design (que
+  decide si algo debe moverse) con el cómo hacerlo bien.
+- Estado: **instalada** como skill propia
+  `gsap_scroll_storytelling` (resumida, sin ejecutar scripts).
+
+### 24. accessibility_audit — que nadie se quede fuera
+- Fuente: [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/tree/main/skills/accessibility-engineering)
+  (124.661 estrellas, MIT), skill accessibility-engineering.
+- Para qué: revisar una web o el chatbot con criterio WCAG 2.2 AA:
+  navegación con teclado, foco visible, contraste, etiquetas en
+  formularios, botones con nombre, mensajes del chat que un lector
+  de pantalla anuncia, botones grandes para el dedo.
+- Por qué esta: es lo que separa una demo bonita de algo que una
+  agencia de verdad puede vender sin miedo.
+- Estado: **instalada** como skill propia `accessibility_audit`.
+  No se adoptaron sus comandos de descarga (npx axe/pa11y) ni su
+  script: la revisión se hace a mano y con herramientas ya fiables.
+
+### 25. seo_schema_preview — que Google te encuentre y el enlace se vea brutal
+- Fuente: [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)
+  (66.207 estrellas, MIT), skills seo-audit y schema (la misma
+  colección de la que salió conversion_copy).
+- Para qué: que una página de negocio aparezca en Google, que al
+  compartir el enlace por WhatsApp o Instagram salga con título,
+  descripción e imagen grandes (Open Graph), y datos estructurados
+  JSON-LD honestos (negocio local, producto, evento) sin inventar
+  precios ni opiniones.
+- Estado: **instalada** como skill propia `seo_schema_preview`.
+  Sin herramientas de pago ni cuentas externas.
+- Solo catalogadas de esta ronda: ai-seo y video de la misma
+  colección (muy largas; video pide claves de herramientas de pago)
+  y performance-optimization de addyosmani (se solapa con lo ya
+  instalado de vídeo hero, PWA y navegación móvil). Las skills de
+  SEO con miles de estrellas pero basadas en scripts y APIs de
+  pago (claude-seo y similares) no se instalan tal cual.
